@@ -1,0 +1,25 @@
+title: Lingering Squilliam
+originalAuthor: dallin1016
+description: Makes the Lingering Will the Lingering Squilliam
+dependencies: 
+assets:
+- name: obj/B_EX420.mdlx
+  method: copy
+  source:
+  - name: obj/B_EX420.mdlx
+- name: remastered/obj/B_EX420.mdlx/-0.dds
+  method: copy
+  source:
+  - name: remastered/obj/B_EX420.mdlx/-0.dds
+- name: remastered/obj/B_EX420.mdlx/-1.dds
+  method: copy
+  source:
+  - name: remastered/obj/B_EX420.mdlx/-1.dds
+- name: remastered/obj/B_EX420.mdlx/-2.dds
+  method: copy
+  source:
+  - name: remastered/obj/B_EX420.mdlx/-2.dds
+- name: remastered/obj/B_EX420.mdlx/-3.dds
+  method: copy
+  source:
+  - name: remastered/obj/B_EX420.mdlx/-3.dds
