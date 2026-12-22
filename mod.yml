@@ -19,7 +19,3 @@ assets:
   method: copy
   source:
   - name: remastered/obj/B_EX420.mdlx/-2.dds
-- name: remastered/obj/B_EX420.mdlx/-3.dds
-  method: copy
-  source:
-  - name: remastered/obj/B_EX420.mdlx/-3.dds
